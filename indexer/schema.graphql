@@ -1,0 +1,17 @@
+type InitializableImmutableAdminUpgradeabilityProxy_Supply {
+  id: ID!
+  reserve: String!
+  user: String!
+  onBehalfOf: String!
+  amount: BigInt!
+  referralCode: BigInt!
+}
+
+type InitializableImmutableAdminUpgradeabilityProxy_Withdraw {
+  id: ID!
+  reserve: String!
+  user: String!
+  to: String!
+  amount: BigInt!
+}
+

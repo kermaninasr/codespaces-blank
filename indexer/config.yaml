@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=./node_modules/envio/evm.schema.json
+name: envio-indexer
+networks:
+- id: 1
+  start_block: 0
+  contracts:
+  - name: InitializableImmutableAdminUpgradeabilityProxy
+    address:
+    - 0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2
+    handler: src/EventHandlers.ts
+    events:
+    - event: Supply(address indexed reserve, address user, address indexed onBehalfOf, uint256 amount, uint16 indexed referralCode)
+    - event: Withdraw(address indexed reserve, address indexed user, address indexed to, uint256 amount)
+unordered_multichain_mode: true
+preload_handlers: true
